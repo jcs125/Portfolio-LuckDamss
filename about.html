@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta name="description" content="" />
+    <meta name="author" content="" />
+    <title>LuckDamss DJ</title>
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+    <!-- Font Awesome icons (free version) -->
+    <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
+    <!-- Google fonts -->
+    <link href="https://fonts.googleapis.com/css?family=Lora:400,700,400italic,700italic" rel="stylesheet" type="text/css" />
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800" rel="stylesheet" type="text/css" />
+    <!-- Core theme CSS (includes Bootstrap) -->
+    <link href="css/styles.css" rel="stylesheet" />
+
+    <style>
+        .main-content-text {
+            font-family: 'Courier New', Courier, monospace;
+            color: #000000;
+            max-width: 700px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+            text-align: center;
+            line-height: 1.6;
+        }
+
+        /* Fade-in animation for sections */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: none;
+        }
+
+        /* Navbar */
+        #mainNav {
+            background: transparent !important;
+            z-index: 1030;
+        }
+
+        #mainNav .navbar-brand,
+        #mainNav .nav-link {
+            font-family: 'Courier New', Courier, monospace;
+            color: #fff !important;
+            font-weight: 700;
+            transition: color 0.3s ease;
+        }
+
+        #mainNav .nav-link:hover {
+            color: #043575 !important; /* exemple d’effet hover */
+        }
+
+        /* Sections with offset for fixed navbar */
+        section, main {
+            scroll-margin-top: 70px; /* Pour scroll natif sur navigateurs modernes */
+        }
+        /* En complément, padding+margin pour compatibilité */
+        #apropos, #video, #texte, #liens {
+            padding-top: 70px;
+            margin-top: -70px;
+        }
+
+        /* YouTube embed container tweaks */
+        .embed-container {
+            position: relative;
+            padding-bottom: 56.25%; /* 16:9 */
+            height: 0;
+            overflow: hidden;
+            max-width: 1300px;
+            margin: 3rem auto;
+            border-radius: 12px;
+            box-shadow: 0 0 30px rgba(32, 26, 146, 0.3);
+            transition: box-shadow 0.3s ease;
+        }
+        .embed-container:hover {
+            box-shadow: 0 0 45px rgba(29, 10, 175, 0.5);
+        }
+        .embed-container iframe {
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            border-radius: 12px;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Navigation-->
+<nav class="navbar navbar-expand-lg navbar-light fixed-top" id="mainNav">
+  <div class="container px-4 px-lg-5">
+    <a class="navbar-brand" href="#">LuckDamss</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive"
+      aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation" style="border:none;">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-center" id="navbarResponsive">
+      <ul class="navbar-nav">
+        <li class="nav-item px-3">
+          <a class="nav-link" href="#apropos">À propos</a>
+        </li>
+        <li class="nav-item px-3">
+          <a class="nav-link" href="#video">Vidéo</a>
+        </li>
+        <li class="nav-item px-3">
+          <a class="nav-link" href="#texte">Texte</a>
+        </li>
+        <li class="nav-item px-3">
+          <a class="nav-link" href="#liens">Mes liens</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Page Header -->
+<header class="masthead fade-in" style="background-image: url('assets/img/logo.png'); height: 300px;">
+  <div class="container position-relative px-4 px-lg-5">
+    <div class="row gx-4 gx-lg-5 justify-content-center">
+      <div class="col-md-10 col-lg-8 col-xl-7 text-center text-light">
+        <div class="page-heading">
+          <!-- Titre ou contenu ici -->
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- Section À propos -->
+<section id="apropos" class="py-5 bg-white text-dark fade-in" style="border-top: 1px solid #fff; border-bottom: 1px solid #fff;">
+  <div class="container px-4 px-lg-5">
+    <h2 class="text-center mb-4 fw-bold">À propos de moi</h2>
+    <p class="text-center fs-5 mx-auto" style="max-width: 700px; font-family: 'Courier New', Courier, monospace;">
+      <span id="typed-text"></span><span class="cursor">|</span>
+    </p>
+  </div>
+</section>
+
+<!-- Video youtube -->
+<section id="video" class="fade-in">
+  <div class="embed-container">
+    <iframe 
+      src="https://www.youtube.com/embed/G6Mh5OGRGe8" 
+      frameborder="0" 
+      allowfullscreen
+      title="LuckDamss DJ Mix"
+    ></iframe>
+  </div>
+</section>
+
+<!-- Texte principal -->
+<main id="texte" class="mb-4 container px-4 px-lg-5 fade-in">
+  <div class="row gx-4 gx-lg-5 justify-content-center">
+    <div class="col-md-10 col-lg-8 col-xl-7 main-content-text animated-text">
+      <p>Depuis mes débuts derrière les platines, j’ai toujours eu cette envie folle de créer une ambiance unique, de faire vibrer chaque soirée au rythme de mes mixes.</p>
+      <p>Chaque set est une aventure, un voyage sonore où je fusionne mes influences, des classiques aux nouveautés, pour captiver le public et faire danser jusqu’au bout de la nuit.</p>
+      <p>DJ généraliste passionné, je puise mon énergie dans les échanges avec le public, en adaptant mes sélections pour que chaque événement soit mémorable.</p>
+      <p>Suis-moi dans cette aventure musicale où la créativité et la bonne vibe sont toujours au rendez-vous.</p>
+    </div>
+  </div>
+</main>
+
+<!-- Section Mes liens -->
+<section id="liens" class="bg-light fade-in">
+  <div class="container px-4 px-lg-5">
+    <h2 class="text-center mb-5 fw-bold">Mes liens</h2>
+    <div class="row justify-content-center g-4">
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+        <a href="https://facebook.com/tonprofil" target="_blank" class="text-decoration-none">
+          <div class="card shadow-sm h-100 text-center p-4 border-0 rounded-3 hover-shadow">
+            <i class="fab fa-facebook fa-3x mb-3 text-primary"></i>
+            <h5 class="card-title text-dark">Facebook</h5>
+          </div>
+        </a>
+      </div>
+
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+        <a href="https://instagram.com/tonprofil" target="_blank" class="text-decoration-none">
+          <div class="card shadow-sm h-100 text-center p-4 border-0 rounded-3 hover-shadow">
+            <i class="fab fa-instagram fa-3x mb-3 text-danger"></i>
+            <h5 class="card-title text-dark">Instagram</h5>
+          </div>
+        </a>
+      </div>
+
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+        <a href="https://soundcloud.com/tonprofil" target="_blank" class="text-decoration-none">
+          <div class="card shadow-sm h-100 text-center p-4 border-0 rounded-3 hover-shadow">
+            <i class="fab fa-soundcloud fa-3x mb-3 text-warning"></i>
+            <h5 class="card-title text-dark">SoundCloud</h5>
+          </div>
+        </a>
+      </div>
+
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+        <a href="https://youtube.com/tonprofil" target="_blank" class="text-decoration-none">
+          <div class="card shadow-sm h-100 text-center p-4 border-0 rounded-3 hover-shadow">
+            <i class="fab fa-youtube fa-3x mb-3 text-danger"></i>
+            <h5 class="card-title text-dark">YouTube</h5>
+          </div>
+        </a>
+      </div>
+
+      <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+        <a href="mailto:contact@luckdamss.com" class="text-decoration-none">
+          <div class="card shadow-sm h-100 text-center p-4 border-0 rounded-3 hover-shadow">
+            <i class="fas fa-envelope fa-3x mb-3 text-secondary"></i>
+            <h5 class="card-title text-dark">Contact Email</h5>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="border-top py-3">
+  <div class="small text-center text-muted fst-italic">Copyright &copy; LuckDamss</div>
+</footer>
+
+<!-- Bootstrap core JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+  // Smooth scroll for navbar links
+  document.querySelectorAll('a.nav-link[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      e.preventDefault();
+      const targetID = this.getAttribute('href').substring(1);
+      const target = document.getElementById(targetID);
+      if(target) {
+        window.scrollTo({
+          top: target.offsetTop - 70,
+          behavior: 'smooth'
+        });
+      }
+    });
+  });
+
+  // Fade-in on scroll
+  const fadeEls = document.querySelectorAll('.fade-in');
+  const appearOptions = {
+    threshold: 0.15,
+    rootMargin: "0px 0px -50px 0px"
+  };
+
+  const appearOnScroll = new IntersectionObserver((entries, appearOnScroll) => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('visible');
+      appearOnScroll.unobserve(entry.target);
+    });
+  }, appearOptions);
+
+  fadeEls.forEach(el => {
+    appearOnScroll.observe(el);
+  });
+</script>
+
+<script>
+  // Effet machine à écrire (typing effect)
+  const text = "Je suis LuckDamss, DJ passionné, prêt à faire vibrer tes soirées avec mes beats et mon énergie. Découvre mon univers musical et suis-moi dans cette aventure sonore.";
+  const typedTextSpan = document.getElementById("typed-text");
+  const cursorSpan = document.querySelector(".cursor");
+
+  let index = 0;
+  const typingDelay = 40;
+
+  function type() {
+    if (index < text.length) {
+      typedTextSpan.textContent += text.charAt(index);
+      index++;
+      setTimeout(type, typingDelay);
+    } else {
+      cursorSpan.style.animation = "blink 1s step-start infinite";
+    }
+  }
+
+  // Curseur clignotant (CSS)
+  const style = document.createElement('style');
+  style.innerHTML = `
+    .cursor {
+      display: inline-block;
+      color: #000000;
+      font-weight: 700;
+      animation: blink 1s step-start infinite;
+      user-select: none;
+    }
+    @keyframes blink {
+      50% { opacity: 0; }
+    }
+  `;
+  document.head.appendChild(style);
+
+  // Lancer l'animation typing au chargement
+  document.addEventListener("DOMContentLoaded", () => {
+    typedTextSpan.textContent = "";
+    type();
+  });
+</script>
+
+</body>
+</html>
